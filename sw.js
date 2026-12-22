@@ -1,11 +1,11 @@
 // Tehty käännöksessä (offline.js). Tallentaa pelin puhelimen muistiin, jotta se toimii ilman verkkoa.
-const CACHE = "kilpa-ajo-1-f5b273001e0c";
+const CACHE = "kilpa-ajo-1-9ddb47c34dfd";
 const FILES = [
   "./",
   "./LICENSES.txt",
-  "./assets/drift-UGTXGsaY.js",
-  "./assets/main-Bl5Gt2li.js",
-  "./assets/sound-Wywui_2A.js",
+  "./assets/drift-DGMJU5hh.js",
+  "./assets/main-BPy4Ml48.js",
+  "./assets/sound-CQB7-hoJ.js",
   "./drift/",
   "./drift/manifest.webmanifest",
   "./icon-180.png",
